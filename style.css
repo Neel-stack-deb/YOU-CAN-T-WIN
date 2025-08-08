@@ -1,0 +1,113 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* Utility classes */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Add your custom styles below */
+
+body {
+    background-color: #031838;
+    font-family: Arial;
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+p {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.buttonElement {
+    background-color: transparent;
+    cursor: pointer;
+    height: 160px;
+    width: 160px;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    margin: 40px 10px;
+    transition: background-color 0.3s, transform 0.3s;
+    cursor: pointer;    
+}
+
+.titleElement {
+    font-size: 25px;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.imageElement {
+    height: 80px;
+}
+
+.resultElement {
+    font-size: 60px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.playerChoiceElement {
+    font-size: 50px;
+    margin: 10px;
+}
+.scoreElement {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left:10px;
+    font-weight: bold;
+}
+.buttonElement:hover {
+    background-color: pink;
+    color: black;
+    transform: scale(1.1);
+}
+.buttonElement:active {
+    background-color: goldenrod;
+    transform: scale(0.9);
+    opacity: 0.8;
+}
+
+.resetButton,.AutoPLayElement {
+    background-color: white;
+    cursor: pointer;
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px 10px;
+    transition: background-color 0.3s, transform 0.3s;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+.resetButton:hover,.AutoPLayElement:hover {
+    background-color: pink;
+    color: goldenrod;
+    transform: scale(1.1);
+}
+
+.resetButton:active,
+.AutoPLayElement:active {
+    background-color: goldenrod;
+    transform: scale(0.9);
+    opacity: 0.9;
+}
